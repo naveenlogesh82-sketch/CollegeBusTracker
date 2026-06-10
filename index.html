@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Bus Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>College Bus Tracking System</h1>
+</header>
+
+<div class="search-section">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Route..."
+        onkeyup="searchBus()"
+    >
+</div>
+
+<h2>Available Buses</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Bus No</th>
+            <th>Route</th>
+            <th>Departure Time</th>
+        </tr>
+    </thead>
+
+    <tbody id="busTable"></tbody>
+</table>
+
+<br>
+
+<a href="admin.html">
+    <button>Open Admin Panel</button>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
